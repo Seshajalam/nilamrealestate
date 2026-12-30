@@ -1,0 +1,8 @@
+node_modules/
+.next/
+.npm-cache/
+*.log
+.env*.local
+
+out/
+nilamrealestate-pages.zip
